@@ -1,8 +1,8 @@
 import Hero from "../components/Hero";
 import Skills from "../components/Skills";
 import Experience from "../components/Experience";
-import ProjectList from "../components/ProjectList";
 import GithubActivity from "../components/GithubActivity";
+import ProjectList from "../components/ProjectList";
 
 export default function Home() {
   return (
@@ -10,7 +10,7 @@ export default function Home() {
       <Hero />
       <Skills />
       <Experience />
-      <GithubActivity/>
+      <GithubActivity />
       <ProjectList />
     </div>
   );

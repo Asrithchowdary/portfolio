@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className="page footer">
       <div className="dashed-card connect-card">
         <h3>
-          Let's Connect <Pal pal="moss" />
+          Let's Connect <Pal pal="wyrm" />
         </h3>
         <p>Have a role or project in mind? Reach out on any of these.</p>
         <div className="connect-links">

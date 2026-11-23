@@ -2,12 +2,16 @@ import { FaGithub } from "react-icons/fa";
 import SectionTitle from "./SectionTitle";
 import MoreProjects from "./MoreProjects";
 import { projects } from "../data/projects";
+import type { CSSProperties } from "react";
+import { techColor } from "../data/techColors";
 
-export default function ProjectList() {
+export default function ProjectList({ full = false, limit = 4 }: { full?: boolean; limit?: number }) {
+  const shown = full ? projects : projects.slice(0, limit);
+
   return (
     <section className="projects">
       <SectionTitle>My Projects</SectionTitle>
-      {projects.map((p) => (
+      {shown.map((p) => (
         <a
           key={p.name}
           href={p.github}
@@ -32,12 +36,23 @@ export default function ProjectList() {
             </div>
             <p className="project-desc">{p.desc}</p>
             <div className="project-tech">
-              {p.tech.map((t) => <span key={t}>{t}</span>)}
+                {p.tech.map((t) => {
+                  const c = techColor(t);
+                  return (
+                    <span
+                      key={t}
+                      className={c ? "tech-chip" : undefined}
+                      style={c ? ({ "--tc": c } as CSSProperties) : undefined}
+                    >
+                      {t}
+                    </span>
+                  );
+                })}
             </div>
           </div>
         </a>
       ))}
-      <MoreProjects />
+      <MoreProjects mode={full ? "list" : "link"} />
     </section>
   );
 }

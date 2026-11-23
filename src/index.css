@@ -276,3 +276,86 @@ body {
 
 .connect-card { position: relative;}
 .pal-corner { position: absolute; right: 16px; bottom: 12px;}
+.more-heading { margin: 28px 0 14px; font-size: 1rem; font-weight: 600; }
+
+
+/* GitHub graph colours */
+:root { --gh0: #262626; --gh1: #4a4a4a; --gh2: #757575; --gh3: #a3a3a3; --gh4: #ffffff; }
+.gh-cell { cursor: pointer; }
+.gh-cell:hover { stroke: var(--text); stroke-width: 1; }
+.lv0 { fill: var(--gh0); } .lv1 { fill: var(--gh1); } .lv2 { fill: var(--gh2); }
+.lv3 { fill: var(--gh3); } .lv4 { fill: var(--gh4); }
+.gh-stats { display: flex; flex-direction: column; gap: 2px; }
+.gh-info { font-size: .78rem; color: var(--text-2); font-family: var(--font-mono); }
+
+/* Tech chips and language dots */
+.lang-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.project-tech span.tech-chip {
+  color: color-mix(in srgb, var(--tc) 72%, #ffffff);
+  background: color-mix(in srgb, var(--tc) 14%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc) 38%, transparent);
+}
+
+/* Theme toggle */
+.theme-toggle {
+  position: fixed; top: 14px; right: max(18px, calc((100vw - 700px) / 2 + 18px)); z-index: 1001;
+  width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; border: 1.5px solid var(--border); background: var(--surface);
+  color: var(--text); cursor: pointer; transition: border-color .2s, background .2s;
+}
+.theme-toggle:hover { border-color: var(--border-hover); }
+
+/* Light theme */
+html { color-scheme: dark; }
+body { transition: background .25s ease, color .25s ease; }
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fafaf9; --surface: #ffffff; --text: #18181b; --text-2: #52525b;
+  --border: #c7c7cc; --border-hover: #71717a;
+  --gh0: #e4e4e7; --gh1: #a1a1aa; --gh2: #71717a; --gh3: #3f3f46; --gh4: #18181b;
+}
+html[data-theme="light"] .navbar { background: rgba(250,250,249,.75); }
+html[data-theme="light"] .nav-link:hover,
+html[data-theme="light"] .nav-link.active { color: #18181b; }
+html[data-theme="light"] .card-title { background: #e4e4e7; color: #27272a; }
+html[data-theme="light"] .corner { border-color: #52525b; }
+html[data-theme="light"] .avatar { border-color: var(--bg); background: #e4e4e7; }
+html[data-theme="light"] .hero-handle,
+html[data-theme="light"] .hero-meta { color: #71717a; }
+html[data-theme="light"] .dot { color: #a1a1aa; }
+html[data-theme="light"] .bio li { color: #52525b; }
+html[data-theme="light"] .hl { color: #18181b; }
+html[data-theme="light"] .hero-divider { background: linear-gradient(90deg, transparent, #c7c7cc, transparent); }
+html[data-theme="light"] .social-card { color: var(--text); }
+html[data-theme="light"] .pill-btn.blue { color: #fff; }
+html[data-theme="light"] .mini-btn,
+html[data-theme="light"] .connect-btn { color: var(--text); box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+html[data-theme="light"] .mini-btn:hover,
+html[data-theme="light"] .connect-btn:hover { background: #f4f4f5; }
+html[data-theme="light"] .view-all-btn { color: var(--text); }
+html[data-theme="light"] .skill-chip { box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+html[data-theme="light"] .exp-dot { border-color: var(--bg); }
+html[data-theme="light"] .exp-company a { color: var(--text); }
+html[data-theme="light"] .exp-badge.present { background: #dcfce7; color: #166534; }
+html[data-theme="light"] .exp-badge.past { background: #fee2e2; color: #991b1b; }
+html[data-theme="light"] .exp-bullets { color: #52525b; }
+html[data-theme="light"] .gh-footer { color: var(--text-2); }
+html[data-theme="light"] .project-tech span { color: #27272a; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
+html[data-theme="light"] .project-tech span.tech-chip {
+  color: color-mix(in srgb, var(--tc) 80%, #000000);
+  background: color-mix(in srgb, var(--tc) 12%, #ffffff);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tc) 35%, transparent);
+}
+html[data-theme="light"] .repo-meta { color: #71717a; }
+html[data-theme="light"] .more-note a { color: var(--text); }
+html[data-theme="light"] .qr-toggle { color: var(--text); border-color: #c7c7cc; }
+
+.lang-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+
+/* Motion background */
+.motion-bg {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: -1; display: block; pointer-events: none;
+  opacity: .5; transition: opacity .4s ease;
+}
+.motion-bg--off { opacity: 0; }
