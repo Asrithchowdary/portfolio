@@ -352,10 +352,57 @@ html[data-theme="light"] .qr-toggle { color: var(--text); border-color: #c7c7cc;
 
 .lang-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
 
-/* Motion background */
 .motion-bg {
   position: fixed; inset: 0; width: 100%; height: 100%;
   z-index: -1; display: block; pointer-events: none;
-  opacity: .5; transition: opacity .4s ease;
+  opacity: .35;
 }
-.motion-bg--off { opacity: 0; }
+html[data-theme="light"] .motion-bg {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: multiply;
+  opacity: .4;
+}
+
+/* Brand colours on hover */
+[data-brand] { --brand: var(--text); }
+[data-brand="github"]   { --brand: var(--text); }
+[data-brand="linkedin"] { --brand: #0a66c2; }
+[data-brand="email"]    { --brand: #ea4335; }
+[data-brand="leetcode"] { --brand: #ffa116; }
+[data-brand="neetcode"] { --brand: #ff7a1a; }
+[data-brand="resume"]   { --brand: #f59e0b; }
+
+.mini-btn[data-brand], .connect-btn[data-brand] {
+  transition: color .2s, background .2s, box-shadow .2s, transform .3s;
+}
+.mini-btn[data-brand]:hover, .connect-btn[data-brand]:hover {
+  color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 14%, var(--surface));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--brand) 55%, transparent);
+}
+.social-card[data-brand]:hover { border-color: var(--brand); }
+.social-card[data-brand]:hover .pill-btn:not(.blue) { color: var(--brand); border-color: var(--brand); }
+
+html[data-theme="light"] .mini-btn[data-brand]:hover,
+html[data-theme="light"] .connect-btn[data-brand]:hover {
+  color: var(--brand);
+  background: color-mix(in srgb, var(--brand) 12%, #ffffff);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--brand) 50%, transparent);
+}
+
+/* Heart tooltip */
+.heart-wrap { position: relative; display: inline-flex; }
+.heart-btn { display: flex; background: none; border: none; padding: 0; cursor: pointer; color: inherit; }
+.heart-tip {
+  position: absolute; left: 50%; bottom: calc(100% + 10px);
+  transform: translate(-50%, 4px);
+  padding: 5px 10px; font-size: .75rem; font-weight: 500; white-space: nowrap;
+  background: var(--surface); color: var(--text); border-radius: 6px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.25), inset 0 0 0 1px #ffffff14;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 20;
+}
+.heart-wrap:hover .heart-tip,
+.heart-wrap:focus-within .heart-tip { opacity: 1; transform: translate(-50%, 0); }
+html[data-theme="light"] .heart-tip {
+  box-shadow: 0 6px 16px rgba(0,0,0,.12), inset 0 0 0 1px rgba(0,0,0,.12);
+}

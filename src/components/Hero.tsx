@@ -62,7 +62,13 @@ export default function Hero() {
 
         <div className="hero-info">
           <h1 className="hero-name">
-            {profile.name} <FaHeart className="heart" />
+            {profile.name}
+            <span className="heart-wrap">
+              <button type="button" className="heart-btn" aria-label={`Role: ${profile.role}`}>
+                <FaHeart className="heart" />
+              </button>
+              <span className="heart-tip" role="tooltip">{profile.role}</span>
+            </span>
           </h1>
           <div className="hero-handle">{profile.handle}</div>
           <div className="hero-role">{profile.role}</div>
@@ -86,7 +92,7 @@ export default function Hero() {
       <div className="hero-divider" />
 
       <div className="social-cards">
-        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="dashed-card social-card">
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="dashed-card social-card" data-brand="github">
           <FaGithub size={26} />
           <div className="social-text">
             <b>GitHub</b>
@@ -94,7 +100,7 @@ export default function Hero() {
           </div>
           <span className="pill-btn">Follow</span>
         </a>
-        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="dashed-card social-card">
+        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="dashed-card social-card" data-brand="linkedin">
           <FaLinkedin size={26} color="#0a66c2" />
           <div className="social-text">
             <b>{profile.name}</b>
@@ -105,14 +111,14 @@ export default function Hero() {
       </div>
 
       <div className="contact-row">
-        <a href={profile.emailLink} target="_blank" rel="noopener noreferrer" className="mini-btn" title="Email me">
+        <a href={profile.emailLink} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="email" title="Email me">
           <FaEnvelope /> Email Me
         </a>
         <span>|</span>
-        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mini-btn" title="GitHub" aria-label="GitHub"><FaGithub /></a>
-        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="mini-btn" title="LinkedIn" aria-label="LinkedIn"><FaLinkedin /></a>
-        <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" title="LeetCode" aria-label="LeetCode"><SiLeetcode /></a>
-        <a href={profile.neetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" title="NeetCode" aria-label="NeetCode"><FaCode /></a>
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="github" title="GitHub" aria-label="GitHub"><FaGithub /></a>
+        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="linkedin" title="LinkedIn" aria-label="LinkedIn"><FaLinkedin /></a>
+        <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="leetcode" title="LeetCode" aria-label="LeetCode"><SiLeetcode /></a>
+        <a href={profile.neetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="neetcode" title="NeetCode" aria-label="NeetCode"><FaCode /></a>
       </div>
     </section>
   );

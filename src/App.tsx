@@ -16,7 +16,7 @@ export default function App() {
   const { theme, toggle } = useTheme();
   return (
     <BrowserRouter>
-      <MotionBackground visible={theme === "dark"} />
+      <MotionBackground />
       <Navbar />
       <ThemeToggle theme={theme} onToggle={toggle} />
       <Suspense fallback={null}>
