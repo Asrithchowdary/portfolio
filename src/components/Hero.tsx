@@ -111,14 +111,14 @@ export default function Hero() {
       </div>
 
       <div className="contact-row">
-        <a href={profile.emailLink} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="email" title="Email me">
+        <a href={profile.emailLink} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="email">
           <FaEnvelope /> Email Me
         </a>
         <span>|</span>
-        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="github" title="GitHub" aria-label="GitHub"><FaGithub /></a>
-        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="linkedin" title="LinkedIn" aria-label="LinkedIn"><FaLinkedin /></a>
-        <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="leetcode" title="LeetCode" aria-label="LeetCode"><SiLeetcode /></a>
-        <a href={profile.neetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="neetcode" title="NeetCode" aria-label="NeetCode"><FaCode /></a>
+        <a href={profile.github} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="github" data-tip="GitHub" aria-label="GitHub"><FaGithub /></a>
+        <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="linkedin" data-tip="LinkedIn" aria-label="LinkedIn"><FaLinkedin /></a>
+        <a href={profile.leetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="leetcode" data-tip="LeetCode" aria-label="LeetCode"><SiLeetcode /></a>
+        <a href={profile.neetcode} target="_blank" rel="noopener noreferrer" className="mini-btn" data-brand="neetcode" data-tip="NeetCode" aria-label="NeetCode"><FaCode /></a>
       </div>
     </section>
   );

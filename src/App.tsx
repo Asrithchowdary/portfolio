@@ -3,7 +3,6 @@ import { lazy, Suspense } from "react";
 import Navbar from "./components/Navbar";
 import ThemeToggle from "./components/ThemeToggle";
 import MotionBackground from "./components/MotionBackground";
-import Footer from "./components/Footer";
 import Home from "./pages/Home";
 import { useClickSound } from "./hooks/useClickSound";
 import { useTheme } from "./hooks/useTheme";
@@ -27,7 +26,6 @@ export default function App() {
           <Route path="*" element={<Home />} />
         </Routes>
       </Suspense>
-      <Footer />
     </BrowserRouter>
   );
 }

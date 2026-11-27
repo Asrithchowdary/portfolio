@@ -5,6 +5,7 @@ import {
 } from "react-icons/si";
 import {
   FaJava, FaLink, FaProjectDiagram, FaDatabase, FaRobot, FaBrain, FaSearch,
+  FaChartLine, FaClipboardCheck, FaLayerGroup,
 } from "react-icons/fa";
 
 export interface Skill {
@@ -18,9 +19,12 @@ export const rowOne: Skill[] = [
   { name: "FastAPI", icon: <SiFastapi />, color: "#05998b" },
   { name: "LangChain", icon: <FaLink />, color: "#4ade80" },
   { name: "LangGraph", icon: <FaProjectDiagram />, color: "#a855f7" },
+  { name: "LangSmith", icon: <FaChartLine />, color: "#10b981" },
   { name: "RAG", icon: <FaDatabase />, color: "#38bdf8" },
+  { name: "Advanced RAG", icon: <FaLayerGroup />, color: "#0ea5e9" },
+  { name: "RAGAS", icon: <FaClipboardCheck />, color: "#ec4899" },
   { name: "AI Agents", icon: <FaRobot />, color: "#f59e0b" },
-  { name: "LLM APIs", icon: <FaBrain />, color: "#ffffff" },
+  { name: "LLM APIs", icon: <FaBrain />, color: "var(--text)" },
   { name: "Java", icon: <FaJava />, color: "#f89820" },
   { name: "Spring Boot", icon: <SiSpringboot />, color: "#6db33f" },
   { name: "React", icon: <SiReact />, color: "#61dafb" },
