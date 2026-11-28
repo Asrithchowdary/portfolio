@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 170" width="300" height="170" role="img" aria-label="ResearchMind cover">
+  <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#0b0d0e"/></linearGradient></defs>
+  <rect width="300" height="170" fill="url(#g1)"/>
+  <g stroke="#4ce3f7" stroke-width="1.2" opacity="0.55" fill="none">
+    <line x1="60" y1="85" x2="120" y2="50"/><line x1="60" y1="85" x2="120" y2="115"/>
+    <line x1="120" y1="50" x2="190" y2="70"/><line x1="120" y1="115" x2="190" y2="100"/>
+    <line x1="190" y1="70" x2="240" y2="85"/><line x1="190" y1="100" x2="240" y2="85"/>
+    <line x1="120" y1="50" x2="120" y2="115"/><line x1="190" y1="70" x2="190" y2="100"/>
+  </g>
+  <g fill="#4ce3f7">
+    <circle cx="60" cy="85" r="7"/><circle cx="120" cy="50" r="5"/><circle cx="120" cy="115" r="5"/>
+    <circle cx="190" cy="70" r="5"/><circle cx="190" cy="100" r="5"/><circle cx="240" cy="85" r="8"/>
+  </g>
+  <circle cx="240" cy="85" r="13" fill="none" stroke="#4ce3f7" stroke-width="1.2" opacity="0.5"/>
+</svg>

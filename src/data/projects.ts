@@ -16,7 +16,7 @@ export const projects: Project[] = [
     desc: "Multi-agent research system. CrewAI search and reader agents gather sources, then LangChain writer and critic chains produce a report. A citation guardrail cross-checks every source against real scraped data to catch hallucinated citations, and an evaluation suite scores report quality.",
     tech: ["Python", "CrewAI", "LangChain", "Ollama", "Qwen2.5", "Tavily", "FastAPI"],
     github: `${GH}/Research-Mind-Multi-Agent-Research-System`,
-    // banner: "/projects/researchmind.png",
+    banner: "/projects/researchmind.svg",
   },
   {
     name: "Financial Agent API",
@@ -24,7 +24,7 @@ export const projects: Project[] = [
     desc: "FastAPI service that accepts a financial PDF and a claimed net income, parses the document, validates the claim against the extracted data with a LangGraph workflow, and returns an LLM summary. Also benchmarks PDF extraction backends on real earnings reports.",
     tech: ["Python", "FastAPI", "LangGraph", "Docling", "RapidOCR", "Ollama", "Mistral"],
     github: `${GH}/Financial-Agent-API`,
-    // banner: "/projects/financial-agent.png",
+    banner: "/projects/financial-agent.svg",
   },
   {
     name: "Email Inbox Routing Agent",
@@ -32,7 +32,7 @@ export const projects: Project[] = [
     desc: "AI agent that reads incoming emails and routes each one to the right destination.",
     tech: ["Python", "AI Agents"],
     github: `${GH}/Email-Inbox-Routing-Agent`,
-    // banner: "/projects/email-routing.png",
+    banner: "/projects/email-routing.svg",
   },
   {
     name: "RAG Q&A Chatbot",
@@ -40,7 +40,7 @@ export const projects: Project[] = [
     desc: "Chatbot that answers questions about uploaded documents. Chunks and embeds content into ChromaDB, retrieves relevant context, and generates grounded answers with Gemini through a Streamlit UI.",
     tech: ["Python", "LangChain", "ChromaDB", "Gemini API", "Streamlit"],
     github: `${GH}/RAG-Resume-Chatbot`,
-    // banner: "/projects/rag-chatbot.png",
+    banner: "/projects/rag-chatbot.svg",
   },
   {
     name: "Incident Management Platform",
