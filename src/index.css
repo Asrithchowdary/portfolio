@@ -423,3 +423,34 @@ html[data-theme="light"] .heart-tip {
 html[data-theme="light"] [data-tip]::after {
   box-shadow: 0 6px 16px rgba(0,0,0,.12), inset 0 0 0 1px rgba(0,0,0,.12);
 }
+
+/* Section headings: gradient pill with pulse on hover */
+.section-title-wrap { margin: 12px 0 16px; }
+.section-title {
+  display: inline-block;
+  border: none;
+  color: #fff;
+  background-image: linear-gradient(30deg, #0400ff, #4ce3f7);
+  background-size: 100% auto;
+  background-position: left center;
+  border-radius: 20px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 500;
+  padding: 0.6em 1.5em;
+  cursor: default;
+  transition: background-position .4s ease, background-size .4s ease;
+}
+.section-title:hover {
+  background-position: right center;
+  background-size: 200% auto;
+  animation: pulse512 1.5s infinite;
+}
+@keyframes pulse512 {
+  0%   { box-shadow: 0 0 0 0 #05bada66; }
+  70%  { box-shadow: 0 0 0 10px rgb(218 103 68 / 0%); }
+  100% { box-shadow: 0 0 0 0 rgb(218 103 68 / 0%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-title:hover { animation: none; }
+}
