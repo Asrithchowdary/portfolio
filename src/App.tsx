@@ -4,14 +4,12 @@ import Navbar from "./components/Navbar";
 import ThemeToggle from "./components/ThemeToggle";
 import MotionBackground from "./components/MotionBackground";
 import Home from "./pages/Home";
-import { useClickSound } from "./hooks/useClickSound";
 import { useTheme } from "./hooks/useTheme";
 
 const Projects = lazy(() => import("./pages/Projects"));
 const Resume = lazy(() => import("./pages/Resume"));
 
 export default function App() {
-  useClickSound();
   const { theme, toggle } = useTheme();
   return (
     <BrowserRouter>

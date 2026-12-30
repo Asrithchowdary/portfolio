@@ -1,10 +1,6 @@
 import { useEffect, useState } from "react";
-import {
-  FaGithub, FaLinkedin, FaEnvelope, FaMapMarkerAlt, FaHeart,
-  FaCode, FaQrcode, FaUser,
-} from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaMapMarkerAlt, FaCode } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
-import { QRCodeSVG } from "qrcode.react";
 import { profile } from "../data/profile";
 
 function useClock(timeZone: string) {
@@ -37,39 +33,14 @@ function renderBio(line: string) {
 
 export default function Hero() {
   const time = useClock(profile.timeZone);
-  const [showQr, setShowQr] = useState(false);
 
   return (
     <section className="hero">
       <div className="hero-top">
-        <div className="avatar-wrap">
-          {showQr ? (
-            <div className="avatar qr-box">
-              <QRCodeSVG value={profile.qrValue} size={104} />
-            </div>
-          ) : (
-            <img src="/avatar.png" alt={profile.name} className="avatar" />
-          )}
-          <button
-            type="button"
-            className="qr-toggle"
-            onClick={() => setShowQr((v) => !v)}
-            aria-label={showQr ? "Show photo" : "Show QR code"}
-          >
-            {showQr ? <FaUser size={12} /> : <FaQrcode size={12} />}
-          </button>
-        </div>
+        <img src="/avatar.png" alt={profile.name} className="avatar" />
 
         <div className="hero-info">
-          <h1 className="hero-name">
-            {profile.name}
-            <span className="heart-wrap">
-              <button type="button" className="heart-btn" aria-label={`Role: ${profile.role}`}>
-                <FaHeart className="heart" />
-              </button>
-              <span className="heart-tip" role="tooltip">{profile.role}</span>
-            </span>
-          </h1>
+          <h1 className="hero-name">{profile.name}</h1>
           <div className="hero-handle">{profile.handle}</div>
           <div className="hero-role">{profile.role}</div>
           <div className="hero-meta">
